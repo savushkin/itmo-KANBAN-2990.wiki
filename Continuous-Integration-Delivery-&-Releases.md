@@ -1,0 +1,1 @@
+http://maven.apache.org/maven-release/maven-release-plugin/
